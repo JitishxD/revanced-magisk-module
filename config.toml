@@ -6,41 +6,42 @@ parallel-jobs = 1
 
 # you can use rvmm-config-gen to generate a config
 
-[YouTube-Morphe]
-app-name = "YouTube"
-build-mode = "both"
+[JYT]
+app-name = "JYT"
+arch = "all"
+rv-brand = "JYT"
+build-mode = "apk"
+version = "20.26.46"
+patcher-args = "-e 'Custom branding' -OcustomName=JYT -OcustomIcon=assets/jyt-icon -e 'Change header' -Ocustom=assets/jyt-header"
+excluded-patches = ""
+patches-source = "MorpheApp/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
+direct-dlurl = "https://github.com/JitishxD/revanced-magisk-module/releases/download/apks/com.google.android.youtube-20.26.46-all.apk"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
-enable-update-checks = true
+enable-update-checks = false
 
-[Music-Morphe]
-app-name = "Music"
-build-mode = "both"
-arch = "both"
+[JMusic]
+app-name = "JMusic"
+arch = "arm64-v8a"
+rv-brand = "JMusic"
+build-mode = "apk"
+version = "9.15.51"
+patches-source = "MorpheApp/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
+direct-dlurl = "https://github.com/JitishxD/revanced-magisk-module/releases/download/apks/com.google.android.apps.youtube.music-9.15.51-arm64-v8a.apk"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube-music"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.youtube.music"
-enable-update-checks = true
+enable-update-checks = false
 
-[Reddit-Morphe]
-app-name = "Reddit"
-build-mode = "apk"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
-dpi = "120-640dpi"
-enable-update-checks = true
-
-[GooglePhotos]
-build-mode = "both"
-patches-source = "RookieEnough/De-Vanced"
-rv-brand = "DeVanced"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/photos/"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.apps.photos"
-enable-update-checks = true
-
-[Twitter]
-patches-source = "crimera/piko"
-patches-version = "dev"
-rv-brand = "Piko"
-archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
-included-patches = "'NewX: Restore Twitter branding'"
-enable-update-checks = true
+# [Reddit-Morphe]
+# app-name = "Reddit"
+# arch = "arm64-v8a"
+# rv-brand = "Morphe"
+# build-mode = "apk"
+# patches-source = "MorpheApp/morphe-patches"
+# cli-source = "MorpheApp/morphe-cli"
+# apkmirror-dlurl = "https://www.apkmirror.com/apk/redditinc/reddit/"
+# archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.reddit.frontpage"
+# dpi = "120-640dpi"
