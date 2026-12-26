@@ -1,5 +1,5 @@
-JMusic: 9.20.53  
-JYT: 20.51.39  
+JMusic: 9.15.51  
+JYT: 20.26.46  
 
 Install [Microg](https://github.com/MorpheApp/MicroG-RE/) for non-root YouTube and YT Music APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach YouTube and YT Music modules from Play Store  
